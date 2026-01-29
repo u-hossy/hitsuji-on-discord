@@ -1,6 +1,6 @@
 # ひつじ on Discord
 
-自分のための便利 Discord Bot
+自分のための便利 Discord Bot (運用終了)
 
 ## 機能
 
